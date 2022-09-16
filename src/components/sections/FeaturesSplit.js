@@ -117,7 +117,7 @@ const FeaturesSplit = ({
                   Creators
                   </h3>
                 <p className="m-0">
-                  We have CoolAllRounder and MrVoidFood who are the main DUDEs of this network and we have Manish who developed the site.
+                  We have CoolAllRounder and Nova who are the main DUDEs of this network and we have Code Cobalt and MrVoid who developed the site.
                   </p>
               </div>
               <div className={
