@@ -61,11 +61,11 @@ const Hero = ({
         <div className={innerClasses}>
           <div className="hero-content">
             <h1 className="mt-0 mb-16 reveal-from-bottom" data-reveal-delay="200">
-              Minecraft, Gaming <span className="text-color-primary">Fusion Networks</span>
+              <span className="text-color-primary">Fusion-network.xyz</span>
             </h1>
             <div className="container-xs">
               <p className="m-0 mb-32 reveal-from-bottom" data-reveal-delay="400">
-                Fusion Networks, we are currently running a minecraft SMP but soon we will launch a pvp server too!
+              Fusion Network , Running an Minecraft SMP Launching an PVP Server Soon
                 </p>
             </div>
           </div>
